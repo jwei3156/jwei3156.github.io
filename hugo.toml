@@ -3,6 +3,9 @@ locale = 'zh-cn'
 title = 'Jw Blog'
 theme = "PaperMod"
 
+[markup.highlight]
+    noClasses = false
+
 [params]
     DisableSpecial1stPost = true
     ShowReadingTime = false
