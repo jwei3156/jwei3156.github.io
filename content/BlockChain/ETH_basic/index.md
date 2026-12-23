@@ -293,6 +293,12 @@ Gas的消耗为固定的21000Gas加上执行的Gas
 
 
 
+### DAO
+
+去中心化自治组织（Decentralized Autonomous Organization）
+
+通过在链上提交提案后转换成代码进行投票，you
+
 
 
 
