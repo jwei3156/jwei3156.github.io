@@ -1,0 +1,9 @@
+.math-block {
+    margin: var(--content-gap) 0;
+    overflow-x: auto;
+    padding: 0.4em 0;
+}
+
+.math-block math {
+    min-width: max-content;
+}

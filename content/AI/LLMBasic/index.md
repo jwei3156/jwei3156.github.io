@@ -210,9 +210,9 @@ $$
 - 假如通过反向传播修改原始向量，计算得到loss对得分的梯度后
 
 计算loss对embedding参数的梯度，这里用x_1表示上面输入向量e的第一个分量
+
 $$
-\frac{\partial L}{\partial x_1}
-=
+\frac{\partial L}{\partial x_1} =
 \frac{\partial L}{\partial z_1}
 \frac{\partial z_1}{\partial x_1}
 +
@@ -222,6 +222,7 @@ $$
 \frac{\partial L}{\partial z_3}
 \frac{\partial z_3}{\partial x_1}
 $$
+
 计算得到不同参数的梯度后，根据学习率对embedding进行更新
 
 总体来说，人类提供了语言数据和训练目标，模型通过优化损失函数，自行学习到能够表达语义关系的数字表示

@@ -62,3 +62,9 @@ theme = "PaperMod"
     identifier = "AI" # 唯一标识符，用于挂载子菜单
     url = "/ai/"
     weight = 60
+
+[markup.goldmark.extensions.passthrough]
+    enable = true
+
+[markup.goldmark.extensions.passthrough.delimiters]
+    block = [['$$', '$$']]
